@@ -5,13 +5,6 @@
 
 ## The short version
 
-Widget Master is designed to keep your personal data on your device. We don't run servers. We don't have analytics. We don't share anything with anyone. This policy explains what data the app touches, why, and where it goes.# Widget Master Privacy Policy
-
-**Effective date:** May 18, 2026
-**Last updated:** May 18, 2026
-
-## The short version
-
 Widget Master is designed to keep your personal data on your device. We don't run servers. We don't have analytics. We don't share anything with anyone. This policy explains what data the app touches, why, and where it goes.
 
 ---
